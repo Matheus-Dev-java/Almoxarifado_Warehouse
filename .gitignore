@@ -1,0 +1,42 @@
+# ===========================
+# Backend — Java / Maven
+# ===========================
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/*.iml
+
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# ===========================
+# Frontend — Node / Vite
+# ===========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ===========================
+# IDEs
+# ===========================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ===========================
+# Sistema operacional
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Variaveis de ambiente
+# ===========================
+.env
+.env.local
+.env.production
